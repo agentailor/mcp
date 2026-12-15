@@ -1,11 +1,19 @@
 # agentailor-mcp
 
+> [!WARNING]
+> **Deprecated, no longer maintained.** This repository is archived and the `@agentailor/mcp` npm package is deprecated. Agents can read the same content directly, with no server to install:
+>
+> - **Blog index:** [blog.agentailor.com/llms.txt](https://blog.agentailor.com/llms.txt) (full text in `llms-full.txt`, structured index in `llms.json`). Every article also has a Markdown twin at its URL plus `.md`.
+> - **Site index:** [agentailor.com/llms.txt](https://www.agentailor.com/llms.txt), with setup guidance for agents at [agentailor.com/for-agents](https://agentailor.com/for-agents).
+> - **Tool-design guidance:** the `tool-design` skill in [agentailor/skills](https://github.com/agentailor/skills). To build your own MCP server, use [`@agentailor/create-mcp-server`](https://www.npmjs.com/package/@agentailor/create-mcp-server).
+>
+> Existing `npx -y @agentailor/mcp` configs keep working for now, but they get no updates. The rest of this README is kept as a record.
+
 An MCP server that connects your AI assistant to [Agentailor](https://agentailor.com) — search the blog, read articles in full, and pull docs from the open-source repos, all over the Model Context Protocol.
 
 Use it with no clone required:
 
 - **npx (local stdio)** — run `npx @agentailor/mcp` as a command in Claude Desktop and other local clients.
-- **Hosted HTTP** _(coming soon)_ — a zero-install Agentailor-hosted endpoint you point your client at.
 
 Scaffolded with [`@agentailor/create-mcp-server`](https://www.npmjs.com/package/@agentailor/create-mcp-server) on [FastMCP](https://github.com/punkpeye/fastmcp) — the tool building its own ecosystem.
 
@@ -150,10 +158,6 @@ The repo tools read **public** GitHub data, so no token is required. If you hit 
 ```
 
 For Codex, add it under the server's `env` in `config.toml`; for VS Code, add it under the `servers` entry.
-
-### Hosted HTTP (coming soon)
-
-A zero-install, Agentailor-hosted HTTP endpoint is planned — point any streamable-HTTP MCP client at a single URL, nothing to install or run. It isn't live yet; for now use the npx setup above. The endpoint URL will be published on [agentailor.com](https://agentailor.com) when it's ready.
 
 ## Designed to the "Writing Effective Tools for AI Agents" playbook
 
