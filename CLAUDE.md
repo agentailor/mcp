@@ -6,6 +6,8 @@ Guidance for Claude Code (claude.ai/code) when working in this repository.
 
 **agentailor-mcp** is an MCP (Model Context Protocol) server that exposes Agentailor's **public** content to any MCP client: the blog (search + read articles) and the public `agentailor` GitHub org (list repos + read their docs). It was scaffolded with [`@agentailor/create-mcp-server`](https://www.npmjs.com/package/@agentailor/create-mcp-server) and built on [FastMCP](https://github.com/punkpeye/fastmcp).
 
+**Status: deprecated (December 2026).** The repo is being archived and the npm package deprecated: agents read the same content straight from `llms.txt` / `llms.json`, and the server falls outside Agentailor's current focus. Don't add features or cut releases. The README's deprecation notice points users to the replacements. The hosted HTTP endpoint was never launched and won't be.
+
 **This is a public repository.** Keep it self-contained — do not reference internal or private Agentailor projects in code, comments, README, or commits. Scope is public data only; no credentials are required to run.
 
 ### Distribution
